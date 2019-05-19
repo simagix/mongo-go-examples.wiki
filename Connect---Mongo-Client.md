@@ -1,7 +1,7 @@
 # Connect to a Mongo Replica Set
 ## Mongo Shell
 ```
-$ mongo mongo "mongodb://user:password@localhost/?replicaSet=replset&authSource=admin&maxPoolSize=5"
+$ mongo "mongodb://user:password@localhost/?replicaSet=replset&authSource=admin&maxPoolSize=5"
 ```
 
 ## Connect Using URI
