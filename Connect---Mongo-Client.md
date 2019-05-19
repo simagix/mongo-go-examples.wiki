@@ -6,7 +6,7 @@ $ mongo "mongodb://user:password@localhost/?replicaSet=replset&authSource=admin"
 
 ## Connect Using URI
 ```
-uri := "mongodb://user:password@localhost/?replicaSet=replset&authSource=admin&maxPoolSize=5"
+uri := "mongodb://user:password@localhost/?replicaSet=replset&authSource=admin"
 client, err := mongo.Connect(context.TODO(), options.Client().ApplyURI(uri))
 if err != nil {
 	fmt.Println(err.Error())
